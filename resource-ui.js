@@ -22,3 +22,5 @@ function cleanResource686(img){const src=img.getAttribute('src');if(!src||!/^res
 art30.f='res-f.webp';art30.a='res-w.webp';ico.f=pic31('f');ico.a=pic31('a');
 function refreshArt686(){document.querySelectorAll('img.resIcon30').forEach(cleanResource686)}
 const render686=render;render=function(){render686();refreshArt686()};refreshArt686();
+
+art30.f='res-food.webp';art30.z='res-weapons.webp';ico.f=pic31('f');ico.z=pic31('z');
